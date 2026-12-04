@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>OTP Code</title>
+</head>
+<body>
+    <p>Hello {{ user.first_name|default:user.email }},</p>
+    <p>Your OTP for {{ purpose }} is: <strong>{{ otp }}</strong></p>
+    <p>This code expires in {{ expiry }}.</p>
+</body>
+</html>
